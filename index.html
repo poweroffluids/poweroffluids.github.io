@@ -1,7 +1,74 @@
-<!DOCTYPE html>
-<html><head><meta charset="utf-8"><title>Power of Fluids uploader</title></head>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Power of Fluids: how turbines, pumps, fans and engines move the world, opened up and explained. Home of the Power of Fluids Uploader, the channel's own tool for uploading its videos to YouTube.">
+  <title>Power of Fluids</title>
+  <link rel="stylesheet" href="style.css">
+</head>
 <body>
-<h1>Power of Fluids uploader</h1>
-<p>A personal tool that uploads my own explainer videos to my own YouTube channel, as private drafts.</p>
-<p><a href="privacy.html">Privacy policy</a></p>
-</body></html>
+  <header>
+    <div class="wrap">
+      <h1>Power of Fluids</h1>
+      <p class="tagline">Rotating machines &bull; global impact</p>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="#uploader">The uploader app</a>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="terms.html">Terms of service</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>The channel</h2>
+      <p>Power of Fluids is a YouTube channel of explainer videos and Shorts about the machines that move water, air
+        and fire: turbines, pumps, fans, compressors and engines. Each video opens one machine up, rebuilt in 3D, and
+        runs it part by part, narrated and captioned. Every number in a video comes from a solved engineering model
+        or a cited source.</p>
+      <p>
+        <a class="button" href="https://www.youtube.com/@poweroffluids">Watch on YouTube</a>
+        <a class="button" href="https://www.youtube.com/@poweroffluids?sub_confirmation=1">Subscribe</a>
+      </p>
+    </section>
+
+    <section id="uploader">
+      <h2>Power of Fluids Uploader</h2>
+      <p><strong>What it is.</strong> Power of Fluids Uploader is a small desktop app that the channel's owner runs on
+        their own computer to upload the channel's finished videos to YouTube. It is used only by the owner, only for
+        the Power of Fluids channel, and is not offered to anyone else.</p>
+
+      <h3>What it does</h3>
+      <ul>
+        <li>Uploads each finished video and Short to the Power of Fluids YouTube channel as a <strong>private
+          draft</strong>, with its title, description and tags.</li>
+        <li>Adds the video's English captions and its thumbnail.</li>
+        <li>Before sending anything, reads the name of the signed-in channel and refuses to upload unless it is
+          Power of Fluids, so a video can never go to the wrong channel.</li>
+      </ul>
+      <p>The owner then reviews each draft in YouTube Studio and publishes it by hand. The app never publishes,
+        deletes or changes any other video, and it reads no viewer data.</p>
+
+      <h3>Why it asks for access to a Google account</h3>
+      <p>The app uses the YouTube Data API. When the owner signs in with Google, it asks for two permissions:</p>
+      <ul>
+        <li><code>youtube.upload</code>: to upload the videos and set their thumbnails;</li>
+        <li><code>youtube.force-ssl</code>: to add the videos' captions, and to read the signed-in channel's name
+          before uploading.</li>
+      </ul>
+      <p>The sign-in is stored only on the owner's computer. No data from Google is sent to any server of ours, sold or
+        shared. Read the <a href="privacy.html">privacy policy</a> for the details.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a href="privacy.html">Privacy policy</a>
+      <a href="terms.html">Terms of service</a>
+      <a href="https://www.youtube.com/@poweroffluids">YouTube channel</a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,59 @@
+/* Power of Fluids: the channel's cards' colours (navy, blue, cyan; docs/channel-cards.md). No web fonts, no scripts. */
+:root {
+  --navy: #0b111e;
+  --navy-2: #13203a;
+  --blue: #0088ff;
+  --blue-dark: #0060c0;
+  --cyan: #38bdf8;
+  --cyan-light: #7dd3fc;
+  --line: #cfd8e3;
+  --paper: #f3f6fa;
+  --ink: #16202e;
+  --muted: #566273;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+header {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 100%);
+  border-bottom: 3px solid var(--cyan);
+  color: #fff;
+  padding: 2.5rem 1.25rem 2rem;
+}
+header .wrap, main, footer .wrap { max-width: 46rem; margin: 0 auto; }
+header h1 { margin: 0 0 .4rem; font-size: 2rem; line-height: 1.2; letter-spacing: .02em; }
+header p { margin: 0; color: var(--cyan-light); }
+header .tagline { text-transform: uppercase; letter-spacing: .12em; font-size: .85rem; }
+nav { margin-top: 1.2rem; }
+nav a { color: #fff; margin-right: 1.2rem; text-decoration: none; border-bottom: 1px solid rgba(125, 211, 252, .5); }
+nav a:hover { border-bottom-color: var(--cyan); }
+main { padding: 1.5rem 1.25rem 3rem; }
+section {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 1.25rem 1.5rem;
+  margin: 1.25rem 0;
+}
+h2 { color: var(--navy-2); font-size: 1.35rem; margin: 0 0 .6rem; }
+h3 { font-size: 1.05rem; margin: 1.2rem 0 .3rem; }
+a { color: var(--blue-dark); }
+ul { padding-left: 1.3rem; }
+li { margin: .3rem 0; }
+code { background: var(--paper); padding: 0 .3rem; border-radius: 3px; font-size: .92em; overflow-wrap: anywhere; }
+.button {
+  display: inline-block;
+  background: var(--blue);
+  color: #fff;
+  padding: .55rem 1.1rem;
+  border-radius: 6px;
+  text-decoration: none;
+  margin: .3rem .5rem .3rem 0;
+}
+.button:hover { background: var(--blue-dark); }
+footer { border-top: 1px solid var(--line); padding: 1.25rem; color: var(--muted); font-size: .92rem; }
+footer a { margin-right: 1rem; }
